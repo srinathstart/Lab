@@ -125,7 +125,7 @@ The quantitative analysis revealed distinct characteristics between the selected
 9. could (11 occurrences)
 10. replied (9 occurrences)
 
-![Top 10 successors of 'alice' in Alice in Wonderland](3.png)
+![Top 10 successors of 'alice' in Alice in Wonderland](2.png)
 
 #### Brown Corpus - "president" Successors:
 1. of (30 occurrences)
@@ -139,7 +139,7 @@ The quantitative analysis revealed distinct characteristics between the selected
 9. eisenhower (3 occurrences)
 10. in (3 occurrences)
 
-![Top 10 successors of 'president' in Brown Corpus (News)](2.png)
+![Top 10 successors of 'president' in Brown Corpus (News)](3.png)
 
 ### 3.4 Diversity Evaluation
 
