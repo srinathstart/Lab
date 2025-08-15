@@ -76,7 +76,7 @@ The quantitative analysis revealed distinct characteristics between the selected
 | Bigram Count | 100,553 | 34,109 |
 | Mean Successors per Word | 7.67 | 12.94 |
 
-![Corpus Statistics Comparison]{1.png}
+![Corpus Statistics Comparison](1.png)
 
 **Key Insights:**
 - The Brown corpus demonstrates greater lexical diversity with significantly more unique vocabulary
